@@ -1,0 +1,6 @@
+{
+  "name": "Eco Lima Plaza - Catálogo & Reserva de Stands",
+  "description": "Plataforma inmobiliaria comercial para el alquiler de 100 stands comerciales en Av. Brasil 542, Lima. Plano interactivo, catálogo digital y reserva inmediata por WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
